@@ -1,0 +1,27 @@
+artifact_path: /home/runner/work/nepseML/nepseML/mlruns_artifacts/models/m-89b14c0e057343c098dd3f2a54b7b05b/artifacts
+flavors:
+  lightgbm:
+    code: null
+    data: model.skops
+    lgb_version: 4.7.0
+    model_class: lightgbm.sklearn.LGBMRegressor
+    serialization_format: skops
+    skops_trusted_types:
+    - collections.OrderedDict
+    - lightgbm.sklearn.LGBMClassifier
+    - lightgbm.sklearn.LGBMRegressor
+    - lightgbm.basic.Booster
+  python_function:
+    data: model.skops
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.lightgbm
+    python_version: 3.11.18
+mlflow_version: 3.18.0
+model_id: m-89b14c0e057343c098dd3f2a54b7b05b
+model_size_bytes: 213235
+model_uuid: m-89b14c0e057343c098dd3f2a54b7b05b
+prompts: null
+run_id: 796a2354de8648ab88b25b15b14c6052
+utc_time_created: '2026-11-20 18:21:05.400061'
