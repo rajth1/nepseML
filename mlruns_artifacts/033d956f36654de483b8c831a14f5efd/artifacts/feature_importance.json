@@ -1,0 +1,13 @@
+{
+  "symbol": 102,
+  "realized_var_lag_1d": 66,
+  "realized_var_lag_5d": 62,
+  "realized_var_lag_22d": 53,
+  "return_lag_1d": 54,
+  "return_lag_5d": 79,
+  "turnover_lag_5d": 19,
+  "turnover_lag_10d": 6,
+  "volume_lag_5d": 38,
+  "volume_lag_10d": 13,
+  "day_of_week": 12
+}
